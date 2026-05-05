@@ -1,0 +1,9 @@
+import "./components/header";
+import "./components/footer";
+import "./components/card";
+import "./pages/gallery";
+import "./pages/direction";
+import "./pages/home";
+import "./pages/contact";
+import "./pages/blog";
+import "./router/router";
